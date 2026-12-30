@@ -42,7 +42,7 @@ function sendPresetMessage(message) {
 
 function displayUserMessage(message) {
     var chatDisplay = document.getElementById("chat-display");
-    chatDisplay.innerHTML += '<div class="user-message">' + message + '</div>';
+    chatDisplay.appendChild(createChatMessage(message, "user-message"));
     chatDisplay.scrollTop = chatDisplay.scrollHeight;
 }
 
@@ -51,8 +51,15 @@ function displayBotMessage(message) {
     var lines = message.split('\n');
     lines.forEach(line => {
         if(line.trim() !== "") {
-            chatDisplay.innerHTML += '<div class="bot-message">' + line + '</div>';
+            chatDisplay.appendChild(createChatMessage(line, "bot-message"));
         }
     });
     chatDisplay.scrollTop = chatDisplay.scrollHeight;
+}
+
+function createChatMessage(message, className) {
+    const element = document.createElement("div");
+    element.className = className;
+    element.textContent = message;
+    return element;
 }

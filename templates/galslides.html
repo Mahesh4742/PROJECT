@@ -96,7 +96,7 @@
             <a href="courses.html">Courses</a>
             <a href="admissions.html">Admissions</a>
             <a href="contact.html">Contact Us</a>
-            <a href="index.html"> Gallery </a>
+            <a href="MAIN GAL.html"> Gallery </a>
         </nav>
     </header>
     
@@ -106,18 +106,18 @@
   
   <div class="gallery">
     <div class="gallery-item">
-      <img src="image1.jpg" alt="Image 1">
+      <img src="{{ url_for('static', filename='images/cs-event.svg') }}" alt="Computer Science event">
       <div class="gallery-caption">Image 1</div>
     </div>
     
     <div class="gallery-item">
-      <img src="image2.jpg" alt="Image 2">
+      <img src="{{ url_for('static', filename='images/me-event.svg') }}" alt="College event">
       <div class="gallery-caption">Image 2</div>
     </div>
     
     <div class="gallery-item">
       <video controls>
-        <source src="video1.mp4" type="video/mp4">
+        <p>Video preview unavailable</p>
         Your browser does not support the video tag.
       </video>
       <div class="gallery-caption">Video 1</div>
@@ -134,18 +134,18 @@
     
     <div class="gallery">
       <div class="gallery-item">
-        <img src="image1.jpg" alt="Image 1">
+        <img src="{{ url_for('static', filename='images/cs-event.svg') }}" alt="Computer Science event">
         <div class="gallery-caption">Image 1</div>
       </div>
       
       <div class="gallery-item">
-        <img src="image2.jpg" alt="Image 2">
+        <img src="{{ url_for('static', filename='images/me-event.svg') }}" alt="College event">
         <div class="gallery-caption">Image 2</div>
       </div>
       
       <div class="gallery-item">
         <video controls>
-          <source src="video1.mp4" type="video/mp4">
+          <p>Video preview unavailable</p>
           Your browser does not support the video tag.
         </video>
         <div class="gallery-caption">Video 1</div>
